@@ -71,11 +71,18 @@ went with path (b) and your own `zmk-config`, you already have your own
 keymap workflow, skip to step 3.
 
 The template's keymap is intentionally minimal, you'll want to make it your
-own. Easiest way:
+own. A graphical option:
 [nickcoutsos.github.io/keymap-editor](https://nickcoutsos.github.io/keymap-editor/),
-pointed at **your fork** (not the template). Every change there commits
-directly to `config/eyelash_corne.keymap` and triggers a new automatic
-build. Whenever you want to update your keyboard with a new build, repeat
+using its **Clipboard** source (paste the contents of
+`config/eyelash_corne.keymap` from **your fork**, not the template, edit, copy
+the result back into that file and commit) or, in Chromium-based browsers, its
+**File System** source (open a local clone of your fork, let the app write the
+file, then commit and push yourself). Each push triggers a new automatic
+build. The editor's **GitHub** source, which used to commit for you, is being
+discontinued by its author (see
+[Discontinuing GitHub Integration](https://github.com/nickcoutsos/keymap-editor/wiki/Discontinuing-GitHub-Integration),
+no firm date), so don't rely on it. Editing the `.keymap` by hand also works.
+Whenever you want to update your keyboard with a new build, repeat
 step 1(a).4-5 above (download the new `.uf2` artifacts, flash both halves).
 
 ## 3. Install ZMK Companion
